@@ -96,5 +96,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.41
+  },
+  {
+    "keyword": "how to rent wheelchair for airport travel",
+    "title": "How to Rent Wheelc for Airport Travel: Simple Guide",
+    "description": "Learn how to rent wheelchair for airport travel: ask your airline, compare rental options, book early and check the details before you travel.",
+    "file": "how-to-rent-wheelchair-for-airport-travel.html",
+    "date": "2026-12-12",
+    "archetype": "how_to",
+    "archetype_confidence": 0.85,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.25
   }
 ]
