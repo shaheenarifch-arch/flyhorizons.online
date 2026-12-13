@@ -110,5 +110,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.25
+  },
+  {
+    "keyword": "how to pick a scooter rental for hills",
+    "title": "How to Pick a Scooter Rental for Hills: Buyer's Guide",
+    "description": "Learn how to pick a scooter rental for hills: what to check on incline, brakes, wheels and battery, plus Cloud of Goods rental options to consider.",
+    "file": "how-to-pick-a-scooter-rental-for-hills.html",
+    "date": "2026-12-13",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.66,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.41
   }
 ]
