@@ -124,5 +124,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.41
+  },
+  {
+    "keyword": "how to choose jogging stroller for mountain trails",
+    "title": "How to Choose Jogging Stroller for Mountain Trails",
+    "description": "Learn how to choose jogging stroller for mountain trails: wheels, brakes, suspension, harness and fit, plus rental ideas for family trips with kids.",
+    "file": "how-to-choose-jogging-stroller-for-mountain-trails.html",
+    "date": "2026-12-16",
+    "archetype": "how_to",
+    "archetype_confidence": 0.67,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
