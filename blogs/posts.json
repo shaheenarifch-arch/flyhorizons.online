@@ -153,5 +153,19 @@
     "description": "Rent a 7-seat Toyota Grand Highlander or a Toyota Camry near Boston Logan Airport from a local Hopkinton owner. Logan delivery or free Hopkinton pickup, booked on Turo.",
     "file": "boston-logan-airport-car-rental-toyota-grand-highlander-camry.html",
     "date": "2026-12-20"
+  },
+  {
+    "keyword": "best travel bag for weekend trip",
+    "title": "Best Travel Bag for Weekend Trip: Options by Use Case",
+    "description": "Find the best travel bag for weekend trip needs: compare backpacks, duffels, carry-on wheeled bags and more, with selection criteria and limitations.",
+    "file": "best-travel-bag-for-weekend-trip.html",
+    "date": "2026-12-21",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.38
   }
 ]
