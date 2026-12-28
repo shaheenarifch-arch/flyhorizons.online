@@ -30,3 +30,6 @@ This site publishes buying guides and product recommendations. Some links are af
 - [Privacy Policy](https://flyhorizons.online/privacy): How FlyHorizons handles newsletter sign-ups, messages, affiliate link cookies from Sirenis Hotels & Resorts and LandJet, and your privacy choices.
 - [Terms & Conditions](https://flyhorizons.online/terms): The terms for using FlyHorizons.online, including travel information, partner bookings with Sirenis Hotels & Resorts and LandJet, affiliate links and liability.
 - [Shaheen Arif](https://flyhorizons.online/author/shaheen-arif/): Shaheen Arif is the founder of getservices.ai and the editor of FlyHorizons, publishing buying guides about flights, hotels and premium ground travel.
+
+## UAE and Saudi Arabia
+- [Saudi Arabia trip guide](https://flyhorizons.online/saudi): eSIM plans, Riyadh tours and travel tips
